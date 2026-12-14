@@ -1,0 +1,8 @@
+{
+  "repo": "linear/linear",
+  "path": "packages/sdk/src/schema.graphql",
+  "commit": "c63e12e087dbdb34deb75bda112d2afbea0e94fe",
+  "gitBlobSha1": "38ed9e6639dd6e12e2379e102259e7e358b1e2e8",
+  "bytes": 1633303,
+  "license": "MIT"
+}

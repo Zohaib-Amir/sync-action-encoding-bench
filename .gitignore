@@ -1,0 +1,9 @@
+node_modules/
+# Fetched and hash-checked by `pnpm install` (scripts/fetch-schema.mjs).
+schema/schema.graphql
+# Local build notes, not part of the demo.
+DEMO_SPEC.md
+build.log
+concepts.json
+demo_status.json
+dossier.json

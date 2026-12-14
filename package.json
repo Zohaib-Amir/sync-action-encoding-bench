@@ -1,0 +1,30 @@
+{
+  "name": "sync-action-encoding-bench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sizes and encode/decode times of JSON, MessagePack and a schema-derived codec on simulated sync-action batches",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "postinstall": "node scripts/fetch-schema.mjs",
+    "bench": "node --expose-gc --import tsx src/bench.ts",
+    "bench:save": "node --expose-gc --import tsx src/bench.ts --save",
+    "test": "tsx --test test/roundtrip.test.ts test/drift.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "graphql": "17.1.0",
+    "msgpackr": "2.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "msgpackr-extract"]
+  }
+}
